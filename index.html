@@ -16,6 +16,8 @@
       (function () {
         var r = document.documentElement;
         if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) r.classList.add("x-motion");
+        window.addEventListener("error", function () { r.classList.remove("x-motion"); });
+        setTimeout(function () { if (!r.classList.contains("x-ready")) r.classList.remove("x-motion"); }, 4000);
       })();
     </script>
     <style>
@@ -489,6 +491,8 @@
         window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
         window.addEventListener("resize", update);
         update();
+        root.classList.add("x-ready");
+        setTimeout(function () { document.querySelectorAll(".x-reveal, .x-split").forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add("is-in"); }); }, 1500);
       })();
     </script>
   </body>
