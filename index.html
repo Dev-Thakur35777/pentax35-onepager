@@ -101,6 +101,7 @@
       }
       .x-product__icon svg { width: 46%; height: auto; color: var(--x-zinc); transition: transform 1.2s var(--x-ease); }
       .x-product:hover .x-product__icon svg { transform: translateY(-6px) scale(1.04); }
+      .x-credit { position: absolute; right: 8px; bottom: 6px; font: 10px/1.2 var(--font-mono, monospace); color: #ffffff99; letter-spacing: 0.02em; pointer-events: none; }
       .x-product__body { display: grid; gap: 12px; padding: 24px; align-content: start; }
       .x-product__num { font: var(--type-tag); letter-spacing: 0.14em; color: var(--x-amber); }
       .x-product h3 { font: var(--type-title); letter-spacing: -0.01em; }
@@ -258,17 +259,8 @@
             </article>
             <article class="x-product x-reveal" style="--i: 1">
               <div class="x-product__media">
-                <div class="x-product__icon" aria-hidden="true">
-                  <svg viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
-                    <circle cx="96" cy="18" r="8" stroke="var(--x-amber)" />
-                    <path d="M96 4v4M96 28v4M82 18h4M106 18h4M86 8l3 3M103 25l3 3M86 28l3-3M103 11l3-3" stroke="var(--x-amber)" />
-                    <path d="M14 70 L44 34 L104 34 L74 70 Z" />
-                    <path d="M29 52 L89 52 M24 61 H82 M36 43 H96 M34 70 L64 34 M54 70 L84 34" stroke-width="1.4" />
-                    <path d="M30 70 V92 M70 70 V92 M88 49 V92" />
-                    <path d="M30 80 L70 80 M70 86 L88 70" stroke-width="1.4" />
-                    <path d="M8 92 H112" />
-                  </svg>
-                </div>
+                <img src="solar.jpg" alt="Ground-mounted solar array on hot-dip galvanized steel mounting structures" loading="lazy" />
+                <span class="x-credit">Photo: Marta Victoria · CC BY-SA 4.0</span>
               </div>
               <div class="x-product__body">
                 <p class="x-product__num">02</p>
